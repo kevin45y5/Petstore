@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Petstore.BusinessLoguic/Petstore.BusinessLoguic.csproj" />
+  <Project Path="Petstore.DataAccess/Petstore.DataAccess.csproj" />
+  <Project Path="Petstore.Entities/Petstore.Entities.csproj" />
+</Solution>
