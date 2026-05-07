@@ -2,4 +2,5 @@
   <Project Path="Petstore.BusinessLoguic/Petstore.BusinessLoguic.csproj" />
   <Project Path="Petstore.DataAccess/Petstore.DataAccess.csproj" />
   <Project Path="Petstore.Entities/Petstore.Entities.csproj" />
+  <Project Path="Petstore.WebApplication/Petstore.WebApplication.csproj" />
 </Solution>
